@@ -1,0 +1,562 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: "Noto Sans", sans-serif;
+
+}
+.navbar{
+    padding:5px  20px;
+    display: flex;
+    gap: 50PX;
+    align-items: center;
+    position: sticky;
+    top: 0px;
+    background-color: white;
+}
+.navbar ul{
+    display: flex;
+list-style: none;
+    gap: 50px;
+    
+}
+.navbar li a{
+    text-decoration: none;
+    color: #696d72;
+
+
+}
+.navbar li a:hover{
+    color: black;
+}
+.navbar input{
+    border-radius: 20px;
+    padding: 10px 30px;
+    width:200px ;
+    border: 1px solid white;
+    background-color:#f5f6f7 ;
+    margin-left: 100px;
+}
+.navbar input:hover{
+    background-color: lightskyblue;
+
+}
+.navbar button{
+    border: none;
+    background-color: white;
+    border-radius: 20px;
+
+}
+.navbar button:hover{
+    background-color: whitesmoke;
+    width: 100px;
+    text-align: center;
+    padding: 10px 20px;
+    
+
+}
+
+/* Hero Section */
+.head{
+    padding: 25px;  20px;
+    background-color:#1973e7 ;
+    color:#ffffff ;
+    font-size: 16px;
+    
+   
+}
+.sect{
+  display: flex;  
+  justify-content: space-between;
+  padding: 50px 100px;
+  gap: 80px;
+  align-items: center;
+  font-family: "Noto Sans", sans-serif;
+}
+.sect img{
+    width: 500px;
+}
+.sect1 h3{
+    font-size: 64px;
+    font-weight: 700;
+
+}
+.sect1 p{
+    font-size: 20px;
+    font-weight: 200;
+}
+
+/* Section 1 */
+
+.card{
+    margin: 50px 100px;
+    display: flex;
+    gap: 40px;
+    
+
+}
+.card1{
+    background-color: #f5f6f7;
+    padding: 10px 30px;
+    border-radius: 20px;
+}
+.card1 img{
+    width: 300px;
+    padding: 20px 40px;
+    
+}
+
+.card1 h2 a{
+    color: black;
+    text-decoration: none;
+}
+.card1 h2 a:hover{
+    text-decoration: underline;
+}
+.btn2{
+    padding: 10px 10px;
+    margin: 10px 40px;
+    border: 2px solid blue;
+    border-radius: 20px;
+    color: blue;
+    cursor: pointer;
+}
+.btn2:hover{
+    border: none;
+    background-color: #f5f6f7;
+}
+.card2{
+    background-color: #f5f6f7;
+    padding: 10px 30px;
+    border-radius: 20px;
+}
+.card2 img{
+    padding: 20px 40px;
+    width: 300px;
+}
+
+.card2 h2 a{
+    color: black;
+    text-decoration: none;
+}
+.card2 h2 a:hover{
+    text-decoration: underline;
+}
+.card3{
+    background-color: #f5f6f7;
+    padding: 10px 30px;
+    border-radius: 20px;
+}
+.card3 img{
+    padding: 20px 40px;
+    width: 300px;
+}
+
+.card3 h2 a{
+    color: black;
+    text-decoration: none;
+}
+.card3 h2 a:hover{
+    text-decoration: underline;
+}
+.btn3{
+    padding: 10px 10px;
+    margin: 20px 40px;
+    border: 2px solid blue;
+    border-radius: 20px;
+    color: blue;
+   margin-left: 1100px;
+   position: absolute;
+    top: 1050px;
+}
+.btn3:hover{
+    border: none;
+    background-color: #f5f6f}
+
+    /*  */
+
+/* SECTION 2*/
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding-bottom: 60px;
+  padding: 50px 100px;
+  background-color: #f5f6f7;
+}
+
+.header h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.header p {
+  max-width: 600px;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+
+/* pages */
+.pages{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 50px 100px;
+    background-color: #f5f6f7;
+
+}
+.page{
+    background-color: white;
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+}
+.page h3{
+    margin-bottom: 15px;
+    font-size: 20px;
+
+}
+.page p{
+    color: #4b5563;
+    line-height: 1.6;
+}
+/* Section 3 */
+.middle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding-bottom: 60px;
+  padding: 50px 100px;
+  
+}
+
+.middle h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.middle p {
+  max-width: 600px;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+/* middle */
+
+
+.mids{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 50px 100px;
+    
+
+}
+.mid{
+    background-color: white;
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+    background-color: #f5f6f7;
+}
+.mid h3{
+    margin-bottom: 15px;
+    font-size: 20px;
+
+}
+.mid p{
+    color: #4b5563;
+    line-height: 1.6;
+}
+
+
+.mid img{
+    width: 300px;
+    padding: 20px 40px;
+}
+
+
+/* Section 4 */
+.form{
+
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding-bottom: 60px;
+  padding: 50px 100px;
+}
+
+
+.form h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.form p{
+  
+  color: #4b5563;
+  line-height: 1.6;
+}
+.forms{
+    display: flex;
+    justify-content: space-between;
+    background-color: #f5f6f7;
+}
+.forms img{
+    width: 300px;
+
+   
+}
+.form button{
+    margin-left: 500px;
+}
+
+
+/* Section 5 */
+.bases{
+    justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding-bottom: 60px;
+  padding: 50px 100px;
+  display: flex;
+  border: 1px solid #e5e7eb;
+  
+
+}
+
+.base h2{
+    padding-bottom: 20px;
+
+}
+.base p{
+    padding-bottom: 20px;
+    color: #4b5563;
+  line-height: 1.6;
+}
+.base p a{
+    text-decoration: none;
+    color: blue;
+
+}
+.base p a:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.base1 h4 a{
+    text-decoration: none;
+    color: #494d53;
+    padding-bottom: 50px;
+   
+
+
+}
+.base1 h4 a:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.base1 p{
+    font-size: 14px;
+    margin-bottom: 10px;
+    
+   
+  line-height: 1.6;
+
+}
+.base1 h4{
+     color: #4b5563;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* Section 6 */
+
+
+
+.cases{
+    justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding-bottom: 60px;
+  padding: 50px 100px;
+  display: flex;
+  border: 1px solid #e5e7eb;
+  background-color: #f5f6f7;
+  
+
+}
+
+.case h2{
+    padding-bottom: 20px;
+    
+
+}
+.case p{
+    padding-bottom: 20px;
+    color: #494d53;
+  line-height: 1.6;
+}
+.case p a{
+    text-decoration: none;
+    color: blue;
+
+}
+.case p a:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.case1 h4 a{
+    text-decoration: none;
+    color: black;
+    padding-bottom: 50px;
+    color: #696d72;
+   
+
+
+}
+.case1 h4 a:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.case1 p{
+    font-size: 14px;
+    margin-bottom: 10px; 
+  line-height: 1.6;
+
+}
+.case1 h4{
+     color: #4b5563;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+
+
+/* Section 8 */
+
+
+.race h2{
+    padding-bottom: 5px;
+    font-size: larger;
+
+}
+.race p{
+    padding-bottom: 5px;
+    color: #4b5563;
+  line-height: 1.4;
+}
+.race p a{
+    text-decoration: none;
+    color: blue;
+
+}
+.race p a:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.race1 h4 a{
+    text-decoration: none;
+    color: black;
+    padding-bottom: 40px;}
+
+    .race button{
+         padding: 10px 10px;
+    margin: 10px 10px;
+    border: 2px solid blue;
+    border-radius: 20px;
+    color: blue;
+    cursor: pointer;
+    }
+
+
+    /* footer 1 */
+
+
+    .foots{
+        padding: 50px 400px ;
+        text-align: center;
+        background-color: #f5f6f7;
+
+    }
+    .foots h1{
+        font-size: 50;
+        line-height: 1.6;
+        padding-bottom: 5px;
+
+    }
+    .foots p{
+        line-height: 1.6;
+        font-size: 20;
+        padding-bottom: 5px;
+    }
+
+
+
+    /* Form */
+   .now{
+    text-align: left;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+   }
+   .now1{
+    margin-bottom: 20px;
+   }
+   .label{
+    display: block;
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #374151;
+   }
+
+   .input select{
+    width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+   }
+   .input{
+    outline: none;
+    border-color: #2463eb;
+   }
+
+
+   .info-text {
+  font-size: 14px;
+  color: #4b5563;
+  margin: 20px 0;
+  line-height: 1.6;}
+
+  
+.checkbox label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.checkbox a {
+  color: #2563eb;
+  text-decoration: none;}
+
+
+  .sub-btn {
+  margin-top: 20px;
+  padding: 14px;
+  width: 100%;
+  border: none;
+  border-radius: 30px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.sub-btn:hover {
+  background: #1e40af;}
+
+   
